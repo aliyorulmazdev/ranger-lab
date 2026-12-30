@@ -15,7 +15,7 @@ The reference topology is Internet → Caddy → one Rust application → a loca
 | RANGER_WORKERS | 1 | Dedicated calculation threads (1–4). Start with one and measure. |
 | RANGER_PROXY_IP | unset | A single trusted peer allowed to supply X-Real-IP. Never use an arbitrary forwarded address. |
 
-Compose pins the trusted Caddy peer to 172.29.218.2 and overwrites X-Real-IP. Adjust both settings and the network together if that subnet conflicts. If you put another CDN in front, configure its trusted networks separately; otherwise all users may appear to come from the same IP. Apply edge request/connection limits and bandwidth controls before accepting public traffic. Audit and pin container versions for your production release. Test the deployed topology under representative load.
+Compose pins the app to 172.29.218.3 and the trusted Caddy peer to 172.29.218.2 and overwrites X-Real-IP. Adjust both addresses, RANGER_PROXY_IP and the network together if that subnet conflicts. If you put another CDN in front, configure its trusted networks separately; otherwise all users may appear to come from the same IP. Apply edge request/connection limits and bandwidth controls before accepting public traffic. Audit and pin container versions for your production release. Test the deployed topology under representative load.
 
 ## API
 

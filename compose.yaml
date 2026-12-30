@@ -8,7 +8,9 @@ services:
       RANGER_PROXY_IP: 172.29.218.2
       RANGER_WORKERS: "1"
       RANGER_CAPACITY: "48"
-    networks: [private]
+    networks:
+      private:
+        ipv4_address: 172.29.218.3
     volumes: ["jobs:/var/lib/ranger"]
     tmpfs: ["/tmp:size=32m"]
     read_only: true
