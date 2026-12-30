@@ -1,0 +1,14 @@
+/target/
+/web/node_modules/
+/web/dist/
+/web/public/local-icons/
+*.sqlite*
+*.db*
+.env*
+!.env.example
+**/__pycache__/
+*.log
+/.local/
+.vscode/
+.DS_Store
+report.json

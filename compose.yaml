@@ -1,0 +1,52 @@
+name: ranger-lab
+services:
+  lab:
+    build: .
+    restart: unless-stopped
+    init: true
+    environment:
+      RANGER_PROXY_IP: 172.29.218.2
+      RANGER_WORKERS: "1"
+      RANGER_CAPACITY: "48"
+    networks: [private]
+    volumes: ["jobs:/var/lib/ranger"]
+    tmpfs: ["/tmp:size=32m"]
+    read_only: true
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    pids_limit: 64
+    cpus: 1.5
+    mem_limit: 512m
+    logging: &logging
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
+  edge:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    depends_on: [lab]
+    ports: ["80:80", "443:443"]
+    networks:
+      private:
+        ipv4_address: 172.29.218.2
+      public: {}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - certs:/data
+      - config:/config
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 192m
+    pids_limit: 96
+    logging: *logging
+networks:
+  public: {}
+  private:
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.29.218.0/28
+volumes:
+  jobs: {}
+  certs: {}
+  config: {}

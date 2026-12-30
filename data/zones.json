@@ -1,0 +1,2790 @@
+[
+  {
+    "name": "Cadry Ruins [Dehkia's Lantern]",
+    "id": 94,
+    "level": 64,
+    "sheet": 330,
+    "recommended": 1365,
+    "dp": 400,
+    "cap": 1395,
+    "url": "https://bdodb.wiki/zones/lv-64-cadry-ruins-dehkias-lantern",
+    "hp": 1170000,
+    "dr": 995,
+    "spread": 2.3,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Cadry Commander",
+        "npc": 21681,
+        "url": "https://bdoatlas.com/monster/21681/cadry-commander/",
+        "role": "Knight",
+        "height": 300.0,
+        "radius": 70.0,
+        "weight": 1.2,
+        "position": [
+          0.516,
+          -0.1
+        ]
+      },
+      {
+        "name": "Cadry Fighter",
+        "npc": 21289,
+        "url": "https://bdoatlas.com/monster/21289/cadry-fighter/",
+        "role": "Blader",
+        "height": 230.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -0.473,
+          0.334
+        ]
+      },
+      {
+        "name": "Cadry Black Mage",
+        "npc": 21290,
+        "url": "https://bdoatlas.com/monster/21290/cadry-black-mage/",
+        "role": "Sorceress",
+        "height": 230.0,
+        "radius": 70.0,
+        "weight": 0.92,
+        "position": [
+          0.063,
+          -1.269
+        ]
+      },
+      {
+        "name": "Cadry Armored Fighter",
+        "npc": 21291,
+        "url": "https://bdoatlas.com/monster/21291/cadry-armored-fighter/",
+        "role": "Blader",
+        "height": 300.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          0.478,
+          0.523
+        ]
+      },
+      {
+        "name": "Cadry Fighter",
+        "npc": 21289,
+        "url": "https://bdoatlas.com/monster/21289/cadry-fighter/",
+        "role": "Blader",
+        "height": 230.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -0.827,
+          -0.246
+        ]
+      },
+      {
+        "name": "Cadry Black Mage",
+        "npc": 21290,
+        "url": "https://bdoatlas.com/monster/21290/cadry-black-mage/",
+        "role": "Sorceress",
+        "height": 230.0,
+        "radius": 70.0,
+        "weight": 0.92,
+        "position": [
+          0.75,
+          -1.027
+        ]
+      },
+      {
+        "name": "Cadry Armored Fighter",
+        "npc": 21291,
+        "url": "https://bdoatlas.com/monster/21291/cadry-armored-fighter/",
+        "role": "Blader",
+        "height": 300.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -0.242,
+          0.8
+        ]
+      },
+      {
+        "name": "Cadry Fighter",
+        "npc": 21289,
+        "url": "https://bdoatlas.com/monster/21289/cadry-fighter/",
+        "role": "Blader",
+        "height": 230.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -0.448,
+          -0.964
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dokkebi Forest",
+    "id": 96,
+    "level": 64,
+    "sheet": 335,
+    "recommended": 1415,
+    "dp": 420,
+    "cap": 1445,
+    "url": "https://bdodb.wiki/zones/lv-64-dokkebi-forest",
+    "hp": 1190000,
+    "dr": 1045,
+    "spread": 2.7,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Prankkebi",
+        "npc": 25547,
+        "url": "https://bdoatlas.com/monster/25547/prankkebi/",
+        "role": "Mercenary",
+        "height": 160.0,
+        "radius": 50.0,
+        "weight": 1,
+        "position": [
+          0.289,
+          0.349
+        ]
+      },
+      {
+        "name": "Strongkkebi",
+        "npc": 25548,
+        "url": "https://bdoatlas.com/monster/25548/strongkkebi/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -0.657,
+          -0.274
+        ]
+      },
+      {
+        "name": "Philosophkebi",
+        "npc": 25549,
+        "url": "https://bdoatlas.com/monster/25549/philosophkebi/",
+        "role": "Mercenary",
+        "height": 140.0,
+        "radius": 45.0,
+        "weight": 1,
+        "position": [
+          0.683,
+          -0.458
+        ]
+      },
+      {
+        "name": "Combatkebi",
+        "npc": 25550,
+        "url": "https://bdoatlas.com/monster/25550/combatkebi/",
+        "role": "Mercenary",
+        "height": 320.0,
+        "radius": 75.0,
+        "weight": 1,
+        "position": [
+          -0.287,
+          0.695
+        ]
+      },
+      {
+        "name": "Strongkkebi",
+        "npc": 25548,
+        "url": "https://bdoatlas.com/monster/25548/strongkkebi/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -0.35,
+          -0.938
+        ]
+      },
+      {
+        "name": "Philosophkebi",
+        "npc": 25549,
+        "url": "https://bdoatlas.com/monster/25549/philosophkebi/",
+        "role": "Mercenary",
+        "height": 140.0,
+        "radius": 45.0,
+        "weight": 1,
+        "position": [
+          0.875,
+          0.305
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tungrad Ruins",
+    "id": 84,
+    "level": 64,
+    "sheet": 330,
+    "recommended": 1365,
+    "dp": 410,
+    "cap": 1395,
+    "url": "https://bdodb.wiki/zones/lv-64-tungrad-ruins",
+    "hp": 1170000,
+    "dr": 995,
+    "spread": 2.5,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Tungrad Visionary",
+        "npc": 21011,
+        "url": "https://bdoatlas.com/monster/21011/tungrad-visionary/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.215,
+          0.369
+        ]
+      },
+      {
+        "name": "Tungrad Ascetic",
+        "npc": 21012,
+        "url": "https://bdoatlas.com/monster/21012/tungrad-ascetic/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.197,
+          -0.711
+        ]
+      },
+      {
+        "name": "Tungrad Executioner",
+        "npc": 21013,
+        "url": "https://bdoatlas.com/monster/21013/tungrad-executioner/",
+        "role": "Blader",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          0.627,
+          0.257
+        ]
+      },
+      {
+        "name": "Tungrad Ascetic",
+        "npc": 21012,
+        "url": "https://bdoatlas.com/monster/21012/tungrad-ascetic/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.766,
+          0.075
+        ]
+      },
+      {
+        "name": "Tungrad Ascetic",
+        "npc": 21012,
+        "url": "https://bdoatlas.com/monster/21012/tungrad-ascetic/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          0.477,
+          -0.791
+        ]
+      },
+      {
+        "name": "Tungrad Executioner",
+        "npc": 21013,
+        "url": "https://bdoatlas.com/monster/21013/tungrad-executioner/",
+        "role": "Blader",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          0.121,
+          0.78
+        ]
+      },
+      {
+        "name": "Tungrad Ascetic",
+        "npc": 21012,
+        "url": "https://bdoatlas.com/monster/21012/tungrad-ascetic/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.718,
+          -0.695
+        ]
+      },
+      {
+        "name": "Tungrad Executioner",
+        "npc": 21013,
+        "url": "https://bdoatlas.com/monster/21013/tungrad-executioner/",
+        "role": "Blader",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          0.972,
+          -0.148
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ash Forest [Dehkia's Lantern II]",
+    "id": 91,
+    "level": 65,
+    "sheet": 345,
+    "recommended": 1510,
+    "dp": 430,
+    "cap": 1540,
+    "url": "https://bdodb.wiki/zones/lv-65-ash-forest-dehkias-lantern-ii",
+    "hp": 1230000,
+    "dr": 1140,
+    "spread": 2.2,
+    "speed": 2.15,
+    "mobs": [
+      {
+        "name": "Volkras",
+        "npc": 21101,
+        "url": "https://bdoatlas.com/monster/21101/volkras/",
+        "role": "Mercenary",
+        "height": 450.0,
+        "radius": 90.0,
+        "weight": 1,
+        "position": [
+          -0.541,
+          -0.023
+        ]
+      },
+      {
+        "name": "Barnas",
+        "npc": 21102,
+        "url": "https://bdoatlas.com/monster/21102/barnas/",
+        "role": "Mercenary",
+        "height": 450.0,
+        "radius": 90.0,
+        "weight": 1,
+        "position": [
+          0.448,
+          -0.646
+        ]
+      },
+      {
+        "name": "Gairas",
+        "npc": 21103,
+        "url": "https://bdoatlas.com/monster/21103/gairas/",
+        "role": "Mercenary",
+        "height": 300.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.044,
+          0.706
+        ]
+      },
+      {
+        "name": "Barnas",
+        "npc": 21102,
+        "url": "https://bdoatlas.com/monster/21102/barnas/",
+        "role": "Mercenary",
+        "height": 450.0,
+        "radius": 90.0,
+        "weight": 1,
+        "position": [
+          -0.634,
+          -0.721
+        ]
+      },
+      {
+        "name": "Gairas",
+        "npc": 21103,
+        "url": "https://bdoatlas.com/monster/21103/gairas/",
+        "role": "Mercenary",
+        "height": 300.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.956,
+          -0.068
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Darkseekers' Retreat",
+    "id": 85,
+    "level": 65,
+    "sheet": 340,
+    "recommended": 1460,
+    "dp": 430,
+    "cap": 1490,
+    "url": "https://bdodb.wiki/zones/lv-65-darkseekers-retreat",
+    "hp": 1210000,
+    "dr": 1090,
+    "spread": 2.3,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Mournful Darkseeker",
+        "npc": 21025,
+        "url": "https://bdoatlas.com/monster/21025/mournful-darkseeker/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.349,
+          -0.504
+        ]
+      },
+      {
+        "name": "Punitive Darkseeker",
+        "npc": 21026,
+        "url": "https://bdoatlas.com/monster/21026/punitive-darkseeker/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          0.675,
+          -0.021
+        ]
+      },
+      {
+        "name": "Vengeful Darkseeker",
+        "npc": 21027,
+        "url": "https://bdoatlas.com/monster/21027/vengeful-darkseeker/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.626,
+          0.351
+        ]
+      },
+      {
+        "name": "Eternal Darkseeker",
+        "npc": 21028,
+        "url": "https://bdoatlas.com/monster/21028/eternal-darkseeker/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          0.172,
+          -0.927
+        ]
+      },
+      {
+        "name": "Mournful Darkseeker",
+        "npc": 21025,
+        "url": "https://bdoatlas.com/monster/21025/mournful-darkseeker/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          0.465,
+          0.68
+        ]
+      },
+      {
+        "name": "Punitive Darkseeker",
+        "npc": 21026,
+        "url": "https://bdoatlas.com/monster/21026/punitive-darkseeker/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.923,
+          -0.378
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fortunate Golden Pig Cave",
+    "id": 97,
+    "level": 65,
+    "sheet": 340,
+    "recommended": 1460,
+    "dp": 438,
+    "cap": 1490,
+    "url": "https://bdodb.wiki/zones/lv-65-fortunate-golden-pig-cave",
+    "hp": 1210000,
+    "dr": 1090,
+    "spread": 2,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Elite Golden Pig",
+        "npc": 26732,
+        "url": "https://bdoatlas.com/monster/26732/elite-golden-pig/",
+        "role": "Mercenary",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          0.152,
+          -0.612
+        ]
+      },
+      {
+        "name": "Raider Golden Pig",
+        "npc": 26733,
+        "url": "https://bdoatlas.com/monster/26733/raider-golden-pig/",
+        "role": "Blader",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          0.298,
+          0.51
+        ]
+      },
+      {
+        "name": "Elite Golden Pig",
+        "npc": 26732,
+        "url": "https://bdoatlas.com/monster/26732/elite-golden-pig/",
+        "role": "Mercenary",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          -0.718,
+          -0.383
+        ]
+      },
+      {
+        "name": "Raider Golden Pig",
+        "npc": 26733,
+        "url": "https://bdoatlas.com/monster/26733/raider-golden-pig/",
+        "role": "Blader",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          0.789,
+          -0.403
+        ]
+      },
+      {
+        "name": "Elite Golden Pig",
+        "npc": 26732,
+        "url": "https://bdoatlas.com/monster/26732/elite-golden-pig/",
+        "role": "Mercenary",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          -0.405,
+          0.712
+        ]
+      },
+      {
+        "name": "Raider Golden Pig",
+        "npc": 26733,
+        "url": "https://bdoatlas.com/monster/26733/raider-golden-pig/",
+        "role": "Blader",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          -0.265,
+          -1.027
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Golden Pig Cave",
+    "id": 98,
+    "level": 65,
+    "sheet": 345,
+    "recommended": 1510,
+    "dp": 438,
+    "cap": 1540,
+    "url": "https://bdodb.wiki/zones/lv-65-golden-pig-cave",
+    "hp": 1230000,
+    "dr": 1140,
+    "spread": 2,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Elite Golden Pig",
+        "npc": 22490,
+        "url": "https://bdoatlas.com/monster/22490/elite-golden-pig/",
+        "role": "Mercenary",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          0.513,
+          -0.249
+        ]
+      },
+      {
+        "name": "Raider Golden Pig",
+        "npc": 22492,
+        "url": "https://bdoatlas.com/monster/22492/raider-golden-pig/",
+        "role": "Blader",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          -0.353,
+          0.481
+        ]
+      },
+      {
+        "name": "Elite Golden Pig",
+        "npc": 22490,
+        "url": "https://bdoatlas.com/monster/22490/elite-golden-pig/",
+        "role": "Mercenary",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          -0.15,
+          -0.857
+        ]
+      },
+      {
+        "name": "Raider Golden Pig",
+        "npc": 22492,
+        "url": "https://bdoatlas.com/monster/22492/raider-golden-pig/",
+        "role": "Blader",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          0.681,
+          0.4
+        ]
+      },
+      {
+        "name": "Elite Golden Pig",
+        "npc": 22490,
+        "url": "https://bdoatlas.com/monster/22490/elite-golden-pig/",
+        "role": "Mercenary",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          -0.903,
+          -0.002
+        ]
+      },
+      {
+        "name": "Raider Golden Pig",
+        "npc": 22492,
+        "url": "https://bdoatlas.com/monster/22492/raider-golden-pig/",
+        "role": "Blader",
+        "height": 650.0,
+        "radius": 200.0,
+        "weight": 1,
+        "position": [
+          0.636,
+          -0.824
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Olun's Valley [Dehkia's Lantern II]",
+    "id": 92,
+    "level": 65,
+    "sheet": 340,
+    "recommended": 1460,
+    "dp": 430,
+    "cap": 1490,
+    "url": "https://bdodb.wiki/zones/lv-65-oluns-valley-dehkias-lantern-ii",
+    "hp": 1210000,
+    "dr": 1090,
+    "spread": 2.1,
+    "speed": 2.15,
+    "mobs": [
+      {
+        "name": "Olun's Golem",
+        "npc": 21088,
+        "url": "https://bdoatlas.com/monster/21088/oluns-golem/",
+        "role": "Knight",
+        "height": 600.0,
+        "radius": 250.0,
+        "weight": 1.2,
+        "position": [
+          0.425,
+          0.271
+        ]
+      },
+      {
+        "name": "Boulder Golem",
+        "npc": 21068,
+        "url": "https://bdoatlas.com/monster/21068/boulder-golem/",
+        "role": "Knight",
+        "height": 380.0,
+        "radius": 150.0,
+        "weight": 1.2,
+        "position": [
+          -0.742,
+          -0.082
+        ]
+      },
+      {
+        "name": "Rock Golem",
+        "npc": 21069,
+        "url": "https://bdoatlas.com/monster/21069/rock-golem/",
+        "role": "Knight",
+        "height": 550.0,
+        "radius": 200.0,
+        "weight": 1.2,
+        "position": [
+          0.616,
+          -0.693
+        ]
+      },
+      {
+        "name": "Indomitable Golem",
+        "npc": 21089,
+        "url": "https://bdoatlas.com/monster/21089/indomitable-golem/",
+        "role": "Knight",
+        "height": 550.0,
+        "radius": 200.0,
+        "weight": 1.2,
+        "position": [
+          -0.059,
+          0.843
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Aetherion Castle",
+    "id": 100,
+    "level": 66,
+    "sheet": 350,
+    "recommended": 1565,
+    "dp": 427,
+    "cap": 1595,
+    "url": "https://bdodb.wiki/zones/lv-66-aetherion-castle",
+    "hp": 1250000,
+    "dr": 1195,
+    "spread": 2.8,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Darktouched Spirit Knight",
+        "npc": 27591,
+        "url": "https://bdoatlas.com/monster/27591/darktouched-spirit-knight/",
+        "role": "Knight",
+        "height": 220.0,
+        "radius": 70.0,
+        "weight": 1.2,
+        "position": [
+          -0.076,
+          0.419
+        ]
+      },
+      {
+        "name": "Darktouched Spirit Shaman",
+        "npc": 28147,
+        "url": "https://bdoatlas.com/monster/28147/darktouched-spirit-shaman/",
+        "role": "Sorceress",
+        "height": 220.0,
+        "radius": 70.0,
+        "weight": 0.92,
+        "position": [
+          -0.369,
+          -1.095
+        ]
+      },
+      {
+        "name": "Darktouched Young Spirit",
+        "npc": 28148,
+        "url": "https://bdoatlas.com/monster/28148/darktouched-young-spirit/",
+        "role": "Mercenary",
+        "height": 150.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          0.724,
+          0.072
+        ]
+      },
+      {
+        "name": "Darktouched Root Spirit",
+        "npc": 28383,
+        "url": "https://bdoatlas.com/monster/28383/darktouched-root-spirit/",
+        "role": "Mercenary",
+        "height": 220.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -0.709,
+          0.295
+        ]
+      },
+      {
+        "name": "Darktouched Spirit Knight",
+        "npc": 27591,
+        "url": "https://bdoatlas.com/monster/27591/darktouched-spirit-knight/",
+        "role": "Knight",
+        "height": 220.0,
+        "radius": 70.0,
+        "weight": 1.2,
+        "position": [
+          0.275,
+          -0.926
+        ]
+      },
+      {
+        "name": "Darktouched Spirit Shaman",
+        "npc": 28147,
+        "url": "https://bdoatlas.com/monster/28147/darktouched-spirit-shaman/",
+        "role": "Sorceress",
+        "height": 220.0,
+        "radius": 70.0,
+        "weight": 0.92,
+        "position": [
+          0.376,
+          0.292
+        ]
+      },
+      {
+        "name": "Darktouched Young Spirit",
+        "npc": 28148,
+        "url": "https://bdoatlas.com/monster/28148/darktouched-young-spirit/",
+        "role": "Mercenary",
+        "height": 150.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          -0.889,
+          -0.485
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mirumok Ruins [Dehkia's Lantern]",
+    "id": 106,
+    "level": 66,
+    "sheet": 350,
+    "recommended": 1565,
+    "dp": 427,
+    "cap": 1595,
+    "url": "https://bdodb.wiki/zones/lv-66-mirumok-ruins-dehkias-lantern",
+    "hp": 1250000,
+    "dr": 1195,
+    "spread": 2.65,
+    "speed": 2.15,
+    "mobs": [
+      {
+        "name": "Mirumok",
+        "npc": 21626,
+        "url": "https://bdoatlas.com/monster/21626/mirumok/",
+        "role": "Mercenary",
+        "height": 530.0,
+        "radius": 150.0,
+        "weight": 1,
+        "position": [
+          -0.487,
+          0.12
+        ]
+      },
+      {
+        "name": "Old Mirumok",
+        "npc": 21627,
+        "url": "https://bdoatlas.com/monster/21627/old-mirumok/",
+        "role": "Mercenary",
+        "height": 900.0,
+        "radius": 220.0,
+        "weight": 1,
+        "position": [
+          0.267,
+          -0.724
+        ]
+      },
+      {
+        "name": "Degraded Old Tree Treant",
+        "npc": 21628,
+        "url": "https://bdoatlas.com/monster/21628/degraded-old-tree-treant/",
+        "role": "Knight",
+        "height": 560.0,
+        "radius": 140.0,
+        "weight": 1.2,
+        "position": [
+          0.255,
+          0.628
+        ]
+      },
+      {
+        "name": "Degraded Ruins Tree Treant",
+        "npc": 21629,
+        "url": "https://bdoatlas.com/monster/21629/degraded-ruins-tree-treant/",
+        "role": "Knight",
+        "height": 560.0,
+        "radius": 140.0,
+        "weight": 1.2,
+        "position": [
+          -0.745,
+          -0.499
+        ]
+      },
+      {
+        "name": "Voraro",
+        "npc": 21633,
+        "url": "https://bdoatlas.com/monster/21633/voraro/",
+        "role": "Mercenary",
+        "height": 290.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          0.88,
+          -0.324
+        ]
+      },
+      {
+        "name": "Voraro",
+        "npc": 21633,
+        "url": "https://bdoatlas.com/monster/21633/voraro/",
+        "role": "Mercenary",
+        "height": 290.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          -0.528,
+          0.706
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Orzekea",
+    "id": 99,
+    "level": 66,
+    "sheet": 350,
+    "recommended": 1565,
+    "dp": 440,
+    "cap": 1595,
+    "url": "https://bdodb.wiki/zones/lv-66-orzekea",
+    "hp": 1250000,
+    "dr": 1195,
+    "spread": 2.1,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Centarion",
+        "npc": 24701,
+        "url": "https://bdoatlas.com/monster/24701/centarion/",
+        "role": "Mercenary",
+        "height": 480.0,
+        "radius": 155.0,
+        "weight": 1,
+        "position": [
+          -0.448,
+          -0.391
+        ]
+      },
+      {
+        "name": "Spiran",
+        "npc": 24702,
+        "url": "https://bdoatlas.com/monster/24702/spiran/",
+        "role": "Mercenary",
+        "height": 420.0,
+        "radius": 75.0,
+        "weight": 1,
+        "position": [
+          0.67,
+          -0.212
+        ]
+      },
+      {
+        "name": "Leos",
+        "npc": 24703,
+        "url": "https://bdoatlas.com/monster/24703/leos/",
+        "role": "Mercenary",
+        "height": 320.0,
+        "radius": 165.0,
+        "weight": 1,
+        "position": [
+          -0.475,
+          0.508
+        ]
+      },
+      {
+        "name": "Alketa",
+        "npc": 24706,
+        "url": "https://bdoatlas.com/monster/24706/alketa/",
+        "role": "Mercenary",
+        "height": 400.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.066,
+          -0.942
+        ]
+      },
+      {
+        "name": "Centarion",
+        "npc": 24701,
+        "url": "https://bdoatlas.com/monster/24701/centarion/",
+        "role": "Mercenary",
+        "height": 480.0,
+        "radius": 155.0,
+        "weight": 1,
+        "position": [
+          0.664,
+          0.519
+        ]
+      },
+      {
+        "name": "Spiran",
+        "npc": 24702,
+        "url": "https://bdoatlas.com/monster/24702/spiran/",
+        "role": "Mercenary",
+        "height": 420.0,
+        "radius": 75.0,
+        "weight": 1,
+        "position": [
+          -0.964,
+          -0.109
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Gyfin Rhasia Temple (Upper) [Dehkia's Lantern]",
+    "id": 105,
+    "level": 67,
+    "sheet": 370,
+    "recommended": 1650,
+    "dp": 440,
+    "cap": 1680,
+    "url": "https://bdodb.wiki/zones/lv-67-gyfin-rhasia-temple-upper-dehkias-lantern",
+    "hp": 1290000,
+    "dr": 1280,
+    "spread": 2.5,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Gyfin Rhasia Guard",
+        "npc": 21682,
+        "url": "https://bdoatlas.com/monster/21682/gyfin-rhasia-guard/",
+        "role": "Knight",
+        "height": 420.0,
+        "radius": 110.0,
+        "weight": 1.2,
+        "position": [
+          0.002,
+          -0.624
+        ]
+      },
+      {
+        "name": "Gyfin Rhasia Flamen",
+        "npc": 21683,
+        "url": "https://bdoatlas.com/monster/21683/gyfin-rhasia-flamen/",
+        "role": "Sorceress",
+        "height": 420.0,
+        "radius": 110.0,
+        "weight": 0.92,
+        "position": [
+          0.443,
+          -0.062
+        ]
+      },
+      {
+        "name": "Gyfin Rhasia Decimator",
+        "npc": 21684,
+        "url": "https://bdoatlas.com/monster/21684/gyfin-rhasia-decimator/",
+        "role": "Mercenary",
+        "height": 380.0,
+        "radius": 110.0,
+        "weight": 1,
+        "position": [
+          -0.741,
+          -0.168
+        ]
+      },
+      {
+        "name": "Gyfin Rhasia Crusher",
+        "npc": 21688,
+        "url": "https://bdoatlas.com/monster/21688/gyfin-rhasia-crusher/",
+        "role": "Knight",
+        "height": 700.0,
+        "radius": 170.0,
+        "weight": 1.2,
+        "position": [
+          0.647,
+          -0.591
+        ]
+      },
+      {
+        "name": "Gyfin Rhasia Flamen",
+        "npc": 21683,
+        "url": "https://bdoatlas.com/monster/21683/gyfin-rhasia-flamen/",
+        "role": "Sorceress",
+        "height": 420.0,
+        "radius": 110.0,
+        "weight": 0.92,
+        "position": [
+          -0.156,
+          0.306
+        ]
+      },
+      {
+        "name": "Gyfin Rhasia Decimator",
+        "npc": 21684,
+        "url": "https://bdoatlas.com/monster/21684/gyfin-rhasia-decimator/",
+        "role": "Mercenary",
+        "height": 380.0,
+        "radius": 110.0,
+        "weight": 1,
+        "position": [
+          -0.491,
+          -0.88
+        ]
+      },
+      {
+        "name": "Gyfin Rhasia Crusher",
+        "npc": 21688,
+        "url": "https://bdoatlas.com/monster/21688/gyfin-rhasia-crusher/",
+        "role": "Knight",
+        "height": 700.0,
+        "radius": 170.0,
+        "weight": 1.2,
+        "position": [
+          0.935,
+          0.156
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Nymphamaré Castle",
+    "id": 101,
+    "level": 67,
+    "sheet": 370,
+    "recommended": 1660,
+    "dp": 440,
+    "cap": 1690,
+    "url": "https://bdodb.wiki/zones/lv-67-nymphamare-castle",
+    "hp": 1290000,
+    "dr": 1290,
+    "spread": 2.55,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Coral Dreamfish",
+        "npc": 28110,
+        "url": "https://bdoatlas.com/monster/28110/coral-dreamfish/",
+        "role": "Mercenary",
+        "height": 180.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          0.442,
+          -0.381
+        ]
+      },
+      {
+        "name": "Coral Naga Frontliner",
+        "npc": 28111,
+        "url": "https://bdoatlas.com/monster/28111/coral-naga-frontliner/",
+        "role": "Blader",
+        "height": 650.0,
+        "radius": 150.0,
+        "weight": 1,
+        "position": [
+          -0.171,
+          0.536
+        ]
+      },
+      {
+        "name": "Coral Naga Trickster",
+        "npc": 28112,
+        "url": "https://bdoatlas.com/monster/28112/coral-naga-trickster/",
+        "role": "Sorceress",
+        "height": 200.0,
+        "radius": 50.0,
+        "weight": 0.92,
+        "position": [
+          -0.343,
+          -1.21
+        ]
+      },
+      {
+        "name": "Coral Naga Lookout",
+        "npc": 28113,
+        "url": "https://bdoatlas.com/monster/28113/coral-naga-lookout/",
+        "role": "Sorceress",
+        "height": 250.0,
+        "radius": 70.0,
+        "weight": 0.92,
+        "position": [
+          0.763,
+          -0.271
+        ]
+      },
+      {
+        "name": "Coral Naga Frontliner",
+        "npc": 28111,
+        "url": "https://bdoatlas.com/monster/28111/coral-naga-frontliner/",
+        "role": "Blader",
+        "height": 650.0,
+        "radius": 150.0,
+        "weight": 1,
+        "position": [
+          -0.805,
+          0.232
+        ]
+      },
+      {
+        "name": "Coral Dreamfish",
+        "npc": 28110,
+        "url": "https://bdoatlas.com/monster/28110/coral-dreamfish/",
+        "role": "Mercenary",
+        "height": 180.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          0.391,
+          -0.935
+        ]
+      },
+      {
+        "name": "Coral Naga Frontliner",
+        "npc": 28111,
+        "url": "https://bdoatlas.com/monster/28111/coral-naga-frontliner/",
+        "role": "Blader",
+        "height": 650.0,
+        "radius": 150.0,
+        "weight": 1,
+        "position": [
+          0.29,
+          0.825
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Orbita Castle",
+    "id": 103,
+    "level": 68,
+    "sheet": 380,
+    "recommended": 1770,
+    "dp": 445,
+    "cap": 1800,
+    "url": "https://bdodb.wiki/zones/lv-68-orbita-castle",
+    "hp": 1330000,
+    "dr": 1400,
+    "spread": 2.4,
+    "speed": 2.15,
+    "mobs": [
+      {
+        "name": "Titan",
+        "npc": 28176,
+        "url": "https://bdoatlas.com/monster/28176/titan/",
+        "role": "Knight",
+        "height": 600.0,
+        "radius": 150.0,
+        "weight": 1.2,
+        "position": [
+          0.496,
+          0.13
+        ]
+      },
+      {
+        "name": "Gravekeeper Golem",
+        "npc": 28177,
+        "url": "https://bdoatlas.com/monster/28177/gravekeeper-golem/",
+        "role": "Knight",
+        "height": 400.0,
+        "radius": 150.0,
+        "weight": 1.2,
+        "position": [
+          -0.673,
+          0.114
+        ]
+      },
+      {
+        "name": "Gravewarden of Dawn",
+        "npc": 28178,
+        "url": "https://bdoatlas.com/monster/28178/gravewarden-of-dawn/",
+        "role": "Mercenary",
+        "height": 280.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          0.402,
+          -0.8
+        ]
+      },
+      {
+        "name": "Gravewarden of Dusk",
+        "npc": 28179,
+        "url": "https://bdoatlas.com/monster/28179/gravewarden-of-dusk/",
+        "role": "Mercenary",
+        "height": 280.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          0.194,
+          0.766
+        ]
+      },
+      {
+        "name": "Titan",
+        "npc": 28176,
+        "url": "https://bdoatlas.com/monster/28176/titan/",
+        "role": "Knight",
+        "height": 600.0,
+        "radius": 150.0,
+        "weight": 1.2,
+        "position": [
+          -0.785,
+          -0.647
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dark Energy Floodlands (Great Red Spot)",
+    "id": 110,
+    "level": 69,
+    "sheet": 385,
+    "recommended": 1850,
+    "dp": 450,
+    "cap": 1880,
+    "url": "https://bdodb.wiki/zones/lv-69-dark-energy-floodlands-great-red-spot",
+    "hp": 1360000,
+    "dr": 1480,
+    "spread": 2.35,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Black Spirit-consumed Knight",
+        "npc": 28482,
+        "url": "https://bdoatlas.com/monster/28482/black-spirit-consumed-knight/",
+        "role": "Knight",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1.2,
+        "position": [
+          0.075,
+          0.442
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Valkyrie",
+        "npc": 28483,
+        "url": "https://bdoatlas.com/monster/28483/black-spirit-consumed-valkyrie/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -0.544,
+          -0.55
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Sorceress",
+        "npc": 28484,
+        "url": "https://bdoatlas.com/monster/28484/black-spirit-consumed-sorceress/",
+        "role": "Sorceress",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 0.92,
+        "position": [
+          0.806,
+          -0.59
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Successor",
+        "npc": 28485,
+        "url": "https://bdoatlas.com/monster/28485/black-spirit-consumed-successor/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.624,
+          0.531
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Archer",
+        "npc": 28486,
+        "url": "https://bdoatlas.com/monster/28486/black-spirit-consumed-archer/",
+        "role": "Archer",
+        "height": 250.0,
+        "radius": 70.0,
+        "weight": 0.92,
+        "position": [
+          0.036,
+          -1.506
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dark Energy Floodlands (Orbita)",
+    "id": 109,
+    "level": 69,
+    "sheet": 385,
+    "recommended": 1850,
+    "dp": 450,
+    "cap": 1880,
+    "url": "https://bdodb.wiki/zones/lv-69-dark-energy-floodlands-orbita",
+    "hp": 1360000,
+    "dr": 1480,
+    "spread": 2.6,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Black Spirit-consumed Knight",
+        "npc": 28482,
+        "url": "https://bdoatlas.com/monster/28482/black-spirit-consumed-knight/",
+        "role": "Knight",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1.2,
+        "position": [
+          -0.406,
+          0.247
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Valkyrie",
+        "npc": 28483,
+        "url": "https://bdoatlas.com/monster/28483/black-spirit-consumed-valkyrie/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          0.082,
+          -0.774
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Sorceress",
+        "npc": 28484,
+        "url": "https://bdoatlas.com/monster/28484/black-spirit-consumed-sorceress/",
+        "role": "Sorceress",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 0.92,
+        "position": [
+          0.448,
+          0.078
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Successor",
+        "npc": 28485,
+        "url": "https://bdoatlas.com/monster/28485/black-spirit-consumed-successor/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.827,
+          -0.275
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Archer",
+        "npc": 28486,
+        "url": "https://bdoatlas.com/monster/28486/black-spirit-consumed-archer/",
+        "role": "Archer",
+        "height": 250.0,
+        "radius": 70.0,
+        "weight": 0.92,
+        "position": [
+          0.782,
+          -1.011
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Knight",
+        "npc": 28482,
+        "url": "https://bdoatlas.com/monster/28482/black-spirit-consumed-knight/",
+        "role": "Knight",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1.2,
+        "position": [
+          -0.282,
+          0.822
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dark Energy Floodlands (Zephyros)",
+    "id": 111,
+    "level": 69,
+    "sheet": 385,
+    "recommended": 1850,
+    "dp": 450,
+    "cap": 1880,
+    "url": "https://bdodb.wiki/zones/lv-69-dark-energy-floodlands-zephyros",
+    "hp": 1360000,
+    "dr": 1480,
+    "spread": 2.7,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Black Spirit-consumed Knight",
+        "npc": 28482,
+        "url": "https://bdoatlas.com/monster/28482/black-spirit-consumed-knight/",
+        "role": "Knight",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1.2,
+        "position": [
+          -0.502,
+          -0.251
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Valkyrie",
+        "npc": 28483,
+        "url": "https://bdoatlas.com/monster/28483/black-spirit-consumed-valkyrie/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          0.593,
+          -0.386
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Sorceress",
+        "npc": 28484,
+        "url": "https://bdoatlas.com/monster/28484/black-spirit-consumed-sorceress/",
+        "role": "Sorceress",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 0.92,
+        "position": [
+          -0.276,
+          0.141
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Successor",
+        "npc": 28485,
+        "url": "https://bdoatlas.com/monster/28485/black-spirit-consumed-successor/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.288,
+          -0.859
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Archer",
+        "npc": 28486,
+        "url": "https://bdoatlas.com/monster/28486/black-spirit-consumed-archer/",
+        "role": "Archer",
+        "height": 250.0,
+        "radius": 70.0,
+        "weight": 0.92,
+        "position": [
+          0.777,
+          -0.158
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Valkyrie",
+        "npc": 28483,
+        "url": "https://bdoatlas.com/monster/28483/black-spirit-consumed-valkyrie/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -0.888,
+          0.15
+        ]
+      },
+      {
+        "name": "Black Spirit-consumed Sorceress",
+        "npc": 28484,
+        "url": "https://bdoatlas.com/monster/28484/black-spirit-consumed-sorceress/",
+        "role": "Sorceress",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 0.92,
+        "position": [
+          0.511,
+          -1.374
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tenebraum Castle",
+    "id": 102,
+    "level": 69,
+    "sheet": 390,
+    "recommended": 1890,
+    "dp": 450,
+    "cap": 1920,
+    "url": "https://bdodb.wiki/zones/lv-69-tenebraum-castle",
+    "hp": 1370000,
+    "dr": 1520,
+    "spread": 2.55,
+    "speed": 2.15,
+    "mobs": [
+      {
+        "name": "Manticore",
+        "npc": 28133,
+        "url": "https://bdoatlas.com/monster/28133/manticore/",
+        "role": "Mercenary",
+        "height": 350.0,
+        "radius": 150.0,
+        "weight": 1,
+        "position": [
+          -0.144,
+          -0.604
+        ]
+      },
+      {
+        "name": "Remnant of the Architect",
+        "npc": 28134,
+        "url": "https://bdoatlas.com/monster/28134/remnant-of-the-architect/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 50.0,
+        "weight": 1,
+        "position": [
+          0.561,
+          0.244
+        ]
+      },
+      {
+        "name": "Remnant of the Seer",
+        "npc": 28135,
+        "url": "https://bdoatlas.com/monster/28135/remnant-of-the-seer/",
+        "role": "Sorceress",
+        "height": 270.0,
+        "radius": 50.0,
+        "weight": 0.92,
+        "position": [
+          -0.73,
+          -0.409
+        ]
+      },
+      {
+        "name": "Remnant of the Watcher",
+        "npc": 28136,
+        "url": "https://bdoatlas.com/monster/28136/remnant-of-the-watcher/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 50.0,
+        "weight": 1,
+        "position": [
+          0.484,
+          -0.752
+        ]
+      },
+      {
+        "name": "Remnant of the Architect",
+        "npc": 28134,
+        "url": "https://bdoatlas.com/monster/28134/remnant-of-the-architect/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 50.0,
+        "weight": 1,
+        "position": [
+          0.09,
+          0.766
+        ]
+      },
+      {
+        "name": "Remnant of the Seer",
+        "npc": 28135,
+        "url": "https://bdoatlas.com/monster/28135/remnant-of-the-seer/",
+        "role": "Sorceress",
+        "height": 270.0,
+        "radius": 50.0,
+        "weight": 0.92,
+        "position": [
+          -0.69,
+          -1.162
+        ]
+      },
+      {
+        "name": "Remnant of the Watcher",
+        "npc": 28136,
+        "url": "https://bdoatlas.com/monster/28136/remnant-of-the-watcher/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 50.0,
+        "weight": 1,
+        "position": [
+          0.969,
+          -0.115
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Star's End",
+    "id": 56,
+    "level": 70,
+    "sheet": 395,
+    "recommended": 1920,
+    "dp": 460,
+    "cap": 1950,
+    "url": "https://bdodb.wiki/zones/lv-70-stars-end",
+    "hp": 1390000,
+    "dr": 1550,
+    "spread": 2.35,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Apostle of Corruption",
+        "npc": 25946,
+        "url": "https://bdoatlas.com/monster/25946/apostle-of-corruption/",
+        "role": "Mercenary",
+        "height": 290.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          0.346,
+          -0.494
+        ]
+      },
+      {
+        "name": "Harbinger of Defilement",
+        "npc": 25947,
+        "url": "https://bdoatlas.com/monster/25947/harbinger-of-defilement/",
+        "role": "Mercenary",
+        "height": 250.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.013,
+          0.558
+        ]
+      },
+      {
+        "name": "Apostle of Immorality",
+        "npc": 25948,
+        "url": "https://bdoatlas.com/monster/25948/apostle-of-immorality/",
+        "role": "Mercenary",
+        "height": 390.0,
+        "radius": 110.0,
+        "weight": 1,
+        "position": [
+          -0.514,
+          -0.638
+        ]
+      },
+      {
+        "name": "Harbinger of Corruption",
+        "npc": 25928,
+        "url": "https://bdoatlas.com/monster/25928/harbinger-of-corruption/",
+        "role": "Mercenary",
+        "height": 250.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.81,
+          -0.045
+        ]
+      },
+      {
+        "name": "Harbinger of Immorality",
+        "npc": 25929,
+        "url": "https://bdoatlas.com/monster/25929/harbinger-of-immorality/",
+        "role": "Mercenary",
+        "height": 310.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          -0.68,
+          0.443
+        ]
+      },
+      {
+        "name": "Apostle of Malevolence",
+        "npc": 28652,
+        "url": "https://bdoatlas.com/monster/28652/apostle-of-malevolence/",
+        "role": "Mercenary",
+        "height": 570.0,
+        "radius": 165.0,
+        "weight": 1,
+        "position": [
+          0.142,
+          -1.011
+        ]
+      },
+      {
+        "name": "Apostle of Corruption",
+        "npc": 25946,
+        "url": "https://bdoatlas.com/monster/25946/apostle-of-corruption/",
+        "role": "Mercenary",
+        "height": 290.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          0.537,
+          0.707
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sycraia Ruins Lower Zone",
+    "id": 55,
+    "level": 70,
+    "sheet": 395,
+    "recommended": 1905,
+    "dp": 460,
+    "cap": 1935,
+    "url": "https://bdodb.wiki/zones/lv-70-sycraia-ruins-lower-zone",
+    "hp": 1380000,
+    "dr": 1535,
+    "spread": 2.15,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Pirash",
+        "npc": 25938,
+        "url": "https://bdoatlas.com/monster/25938/pirash/",
+        "role": "Mercenary",
+        "height": 240.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          0.528,
+          -0.02
+        ]
+      },
+      {
+        "name": "Lykin",
+        "npc": 25939,
+        "url": "https://bdoatlas.com/monster/25939/lykin/",
+        "role": "Mercenary",
+        "height": 340.0,
+        "radius": 120.0,
+        "weight": 1,
+        "position": [
+          -0.564,
+          0.279
+        ]
+      },
+      {
+        "name": "Kureba",
+        "npc": 25940,
+        "url": "https://bdoatlas.com/monster/25940/kureba/",
+        "role": "Mercenary",
+        "height": 390.0,
+        "radius": 210.0,
+        "weight": 1,
+        "position": [
+          0.182,
+          -0.85
+        ]
+      },
+      {
+        "name": "Elmermol",
+        "npc": 25924,
+        "url": "https://bdoatlas.com/monster/25924/elmermol/",
+        "role": "Mercenary",
+        "height": 575.0,
+        "radius": 220.0,
+        "weight": 1,
+        "position": [
+          0.408,
+          0.64
+        ]
+      },
+      {
+        "name": "Pirash",
+        "npc": 25938,
+        "url": "https://bdoatlas.com/monster/25938/pirash/",
+        "role": "Mercenary",
+        "height": 240.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          -0.86,
+          -0.39
+        ]
+      },
+      {
+        "name": "Lykin",
+        "npc": 25939,
+        "url": "https://bdoatlas.com/monster/25939/lykin/",
+        "role": "Mercenary",
+        "height": 340.0,
+        "radius": 120.0,
+        "weight": 1,
+        "position": [
+          0.882,
+          -0.489
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Zephyros Castle",
+    "id": 104,
+    "level": 70,
+    "sheet": 395,
+    "recommended": 1980,
+    "dp": 460,
+    "cap": 2010,
+    "url": "https://bdodb.wiki/zones/lv-70-zephyros-castle",
+    "hp": 1410000,
+    "dr": 1610,
+    "spread": 2.65,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Thebe",
+        "npc": 27590,
+        "url": "https://bdoatlas.com/monster/27590/thebe/",
+        "role": "Mercenary",
+        "height": 220.0,
+        "radius": 90.0,
+        "weight": 1,
+        "position": [
+          0.218,
+          0.388
+        ]
+      },
+      {
+        "name": "Zephyros Shadow Knight",
+        "npc": 27592,
+        "url": "https://bdoatlas.com/monster/27592/zephyros-shadow-knight/",
+        "role": "Knight",
+        "height": 650.0,
+        "radius": 100.0,
+        "weight": 1.2,
+        "position": [
+          -0.623,
+          -0.37
+        ]
+      },
+      {
+        "name": "Zephyros Shadow Priest",
+        "npc": 27595,
+        "url": "https://bdoatlas.com/monster/27595/zephyros-shadow-priest/",
+        "role": "Sorceress",
+        "height": 220.0,
+        "radius": 70.0,
+        "weight": 0.92,
+        "position": [
+          0.729,
+          -0.802
+        ]
+      },
+      {
+        "name": "Metis",
+        "npc": 27596,
+        "url": "https://bdoatlas.com/monster/27596/metis/",
+        "role": "Mercenary",
+        "height": 380.0,
+        "radius": 120.0,
+        "weight": 1,
+        "position": [
+          -0.402,
+          0.643
+        ]
+      },
+      {
+        "name": "Zephyros Shadow Knight",
+        "npc": 27592,
+        "url": "https://bdoatlas.com/monster/27592/zephyros-shadow-knight/",
+        "role": "Knight",
+        "height": 650.0,
+        "radius": 100.0,
+        "weight": 1.2,
+        "position": [
+          -0.22,
+          -0.981
+        ]
+      },
+      {
+        "name": "Zephyros Shadow Priest",
+        "npc": 27595,
+        "url": "https://bdoatlas.com/monster/27595/zephyros-shadow-priest/",
+        "role": "Sorceress",
+        "height": 220.0,
+        "radius": 70.0,
+        "weight": 0.92,
+        "position": [
+          0.804,
+          -0.018
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Aphrodon Temple",
+    "id": 114,
+    "level": 71,
+    "sheet": 400,
+    "recommended": 2090,
+    "dp": 470,
+    "cap": 2120,
+    "url": "https://bdodb.wiki/zones/lv-71-aphrodon-temple",
+    "hp": 1440000,
+    "dr": 1720,
+    "spread": 2.55,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Goldfield Scarecrow",
+        "npc": 29514,
+        "url": "https://bdoatlas.com/monster/29514/goldfield-scarecrow/",
+        "role": "Mercenary",
+        "height": 280.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          -0.283,
+          0.332
+        ]
+      },
+      {
+        "name": "Goldfield Harvester",
+        "npc": 28656,
+        "url": "https://bdoatlas.com/monster/28656/goldfield-harvester/",
+        "role": "Mercenary",
+        "height": 280.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          -0.103,
+          -0.733
+        ]
+      },
+      {
+        "name": "Goldfield Tiller",
+        "npc": 28657,
+        "url": "https://bdoatlas.com/monster/28657/goldfield-tiller/",
+        "role": "Mercenary",
+        "height": 280.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.567,
+          0.347
+        ]
+      },
+      {
+        "name": "Goldfield Keeper",
+        "npc": 28658,
+        "url": "https://bdoatlas.com/monster/28658/goldfield-keeper/",
+        "role": "Knight",
+        "height": 150.0,
+        "radius": 60.0,
+        "weight": 1.2,
+        "position": [
+          -0.783,
+          -0.042
+        ]
+      },
+      {
+        "name": "Goldfield Sower",
+        "npc": 28659,
+        "url": "https://bdoatlas.com/monster/28659/goldfield-sower/",
+        "role": "Sorceress",
+        "height": 280.0,
+        "radius": 60.0,
+        "weight": 0.92,
+        "position": [
+          0.575,
+          -1.162
+        ]
+      },
+      {
+        "name": "Goldfield Scarecrow",
+        "npc": 29514,
+        "url": "https://bdoatlas.com/monster/29514/goldfield-scarecrow/",
+        "role": "Mercenary",
+        "height": 280.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          -0.012,
+          0.788
+        ]
+      },
+      {
+        "name": "Goldfield Harvester",
+        "npc": 28656,
+        "url": "https://bdoatlas.com/monster/28656/goldfield-harvester/",
+        "role": "Mercenary",
+        "height": 280.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          -0.621,
+          -0.796
+        ]
+      },
+      {
+        "name": "Goldfield Tiller",
+        "npc": 28657,
+        "url": "https://bdoatlas.com/monster/28657/goldfield-tiller/",
+        "role": "Mercenary",
+        "height": 280.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.968,
+          -0.002
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Gavinya Coastal Cliff",
+    "id": 113,
+    "level": 71,
+    "sheet": 400,
+    "recommended": 1990,
+    "dp": 470,
+    "cap": 2020,
+    "url": "https://bdodb.wiki/zones/lv-71-gavinya-coastal-cliff",
+    "hp": 1410000,
+    "dr": 1620,
+    "spread": 2.5,
+    "speed": 2.15,
+    "mobs": [
+      {
+        "name": "Sulfur Volcano Golem",
+        "npc": 28758,
+        "url": "https://bdoatlas.com/monster/28758/sulfur-volcano-golem/",
+        "role": "Knight",
+        "height": 600.0,
+        "radius": 240.0,
+        "weight": 1.2,
+        "position": [
+          -0.534,
+          -0.105
+        ]
+      },
+      {
+        "name": "Sulfur Boulder Golem",
+        "npc": 28759,
+        "url": "https://bdoatlas.com/monster/28759/sulfur-boulder-golem/",
+        "role": "Knight",
+        "height": 500.0,
+        "radius": 140.0,
+        "weight": 1.2,
+        "position": [
+          0.505,
+          -0.554
+        ]
+      },
+      {
+        "name": "Sulfur Rock Golem",
+        "npc": 28760,
+        "url": "https://bdoatlas.com/monster/28760/sulfur-rock-golem/",
+        "role": "Knight",
+        "height": 500.0,
+        "radius": 140.0,
+        "weight": 1.2,
+        "position": [
+          -0.074,
+          0.668
+        ]
+      },
+      {
+        "name": "Sulfur Volcano Golem",
+        "npc": 28758,
+        "url": "https://bdoatlas.com/monster/28758/sulfur-volcano-golem/",
+        "role": "Knight",
+        "height": 600.0,
+        "radius": 240.0,
+        "weight": 1.2,
+        "position": [
+          -0.508,
+          -0.775
+        ]
+      },
+      {
+        "name": "Sulfur Boulder Golem",
+        "npc": 28759,
+        "url": "https://bdoatlas.com/monster/28759/sulfur-boulder-golem/",
+        "role": "Knight",
+        "height": 500.0,
+        "radius": 140.0,
+        "weight": 1.2,
+        "position": [
+          0.893,
+          0.066
+        ]
+      },
+      {
+        "name": "Sulfur Rock Golem",
+        "npc": 28760,
+        "url": "https://bdoatlas.com/monster/28760/sulfur-rock-golem/",
+        "role": "Knight",
+        "height": 500.0,
+        "radius": 140.0,
+        "weight": 1.2,
+        "position": [
+          -0.818,
+          0.41
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Hermesia Inner Castle",
+    "id": 115,
+    "level": 72,
+    "sheet": 405,
+    "recommended": 2220,
+    "dp": 485,
+    "cap": 2250,
+    "url": "https://bdodb.wiki/zones/lv-72-hermesia-inner-castle",
+    "hp": 1490000,
+    "dr": 1850,
+    "spread": 2.4,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Enslaved Overseer",
+        "npc": 28696,
+        "url": "https://bdoatlas.com/monster/28696/enslaved-overseer/",
+        "role": "Knight",
+        "height": 400.0,
+        "radius": 100.0,
+        "weight": 1.2,
+        "position": [
+          -0.275,
+          -0.537
+        ]
+      },
+      {
+        "name": "Enslaved Miner",
+        "npc": 28697,
+        "url": "https://bdoatlas.com/monster/28697/enslaved-miner/",
+        "role": "Mercenary",
+        "height": 320.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          0.619,
+          0.07
+        ]
+      },
+      {
+        "name": "Enslaved Porter",
+        "npc": 28698,
+        "url": "https://bdoatlas.com/monster/28698/enslaved-porter/",
+        "role": "Mercenary",
+        "height": 320.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          -0.642,
+          0.23
+        ]
+      },
+      {
+        "name": "Markthanan's Servant",
+        "npc": 28699,
+        "url": "https://bdoatlas.com/monster/28699/markthanans-servant/",
+        "role": "Mercenary",
+        "height": 640.0,
+        "radius": 600.0,
+        "weight": 1,
+        "position": [
+          0.273,
+          -0.836
+        ]
+      },
+      {
+        "name": "Enslaved Overseer",
+        "npc": 28696,
+        "url": "https://bdoatlas.com/monster/28696/enslaved-overseer/",
+        "role": "Knight",
+        "height": 400.0,
+        "radius": 100.0,
+        "weight": 1.2,
+        "position": [
+          0.317,
+          0.678
+        ]
+      },
+      {
+        "name": "Enslaved Miner",
+        "npc": 28697,
+        "url": "https://bdoatlas.com/monster/28697/enslaved-miner/",
+        "role": "Mercenary",
+        "height": 320.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          -0.803,
+          -0.48
+        ]
+      },
+      {
+        "name": "Enslaved Porter",
+        "npc": 28698,
+        "url": "https://bdoatlas.com/monster/28698/enslaved-porter/",
+        "role": "Mercenary",
+        "height": 320.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          0.891,
+          -0.375
+        ]
+      },
+      {
+        "name": "Enslaved Miner",
+        "npc": 28697,
+        "url": "https://bdoatlas.com/monster/28697/enslaved-miner/",
+        "role": "Mercenary",
+        "height": 320.0,
+        "radius": 80.0,
+        "weight": 1,
+        "position": [
+          -0.492,
+          0.74
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Magaia Temple",
+    "id": 116,
+    "level": 73,
+    "sheet": 410,
+    "recommended": 2340,
+    "dp": 490,
+    "cap": 2370,
+    "url": "https://bdodb.wiki/zones/lv-73-magaia-temple",
+    "hp": 1530000,
+    "dr": 1970,
+    "spread": 2.6,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Sinner of Accusation",
+        "npc": 28704,
+        "url": "https://bdoatlas.com/monster/28704/sinner-of-accusation/",
+        "role": "Mercenary",
+        "height": 240.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.222,
+          -0.575
+        ]
+      },
+      {
+        "name": "Sinner of Incitement",
+        "npc": 28705,
+        "url": "https://bdoatlas.com/monster/28705/sinner-of-incitement/",
+        "role": "Mercenary",
+        "height": 210.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.197,
+          0.528
+        ]
+      },
+      {
+        "name": "Sinner of Blind Faith",
+        "npc": 28707,
+        "url": "https://bdoatlas.com/monster/28707/sinner-of-blind-faith/",
+        "role": "Mercenary",
+        "height": 210.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          -0.643,
+          -0.473
+        ]
+      },
+      {
+        "name": "Sinner of Rejection",
+        "npc": 28708,
+        "url": "https://bdoatlas.com/monster/28708/sinner-of-rejection/",
+        "role": "Mercenary",
+        "height": 210.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.793,
+          -0.274
+        ]
+      },
+      {
+        "name": "Sinner of Invasion",
+        "npc": 28709,
+        "url": "https://bdoatlas.com/monster/28709/sinner-of-invasion/",
+        "role": "Mercenary",
+        "height": 210.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          -0.501,
+          0.612
+        ]
+      },
+      {
+        "name": "Sinner of Accusation",
+        "npc": 28704,
+        "url": "https://bdoatlas.com/monster/28704/sinner-of-accusation/",
+        "role": "Mercenary",
+        "height": 240.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          -0.118,
+          -1.015
+        ]
+      },
+      {
+        "name": "Sinner of Incitement",
+        "npc": 28705,
+        "url": "https://bdoatlas.com/monster/28705/sinner-of-incitement/",
+        "role": "Mercenary",
+        "height": 210.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.741,
+          0.525
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Aresion Temple",
+    "id": 117,
+    "level": 74,
+    "sheet": 415,
+    "recommended": 2455,
+    "dp": 495,
+    "cap": 2485,
+    "url": "https://bdodb.wiki/zones/lv-74-aresion-temple",
+    "hp": 1560000,
+    "dr": 2085,
+    "spread": 2.45,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Curved Blade",
+        "npc": 28686,
+        "url": "https://bdoatlas.com/monster/28686/curved-blade/",
+        "role": "Blader",
+        "height": 220.0,
+        "radius": 45.0,
+        "weight": 1,
+        "position": [
+          0.529,
+          -0.171
+        ]
+      },
+      {
+        "name": "Tempered Spear",
+        "npc": 28687,
+        "url": "https://bdoatlas.com/monster/28687/tempered-spear/",
+        "role": "Mercenary",
+        "height": 220.0,
+        "radius": 45.0,
+        "weight": 1,
+        "position": [
+          -0.436,
+          0.421
+        ]
+      },
+      {
+        "name": "Steadfast Arrow",
+        "npc": 28688,
+        "url": "https://bdoatlas.com/monster/28688/steadfast-arrow/",
+        "role": "Archer",
+        "height": 220.0,
+        "radius": 45.0,
+        "weight": 0.92,
+        "position": [
+          -0.035,
+          -1.321
+        ]
+      },
+      {
+        "name": "Curved Blade",
+        "npc": 28686,
+        "url": "https://bdoatlas.com/monster/28686/curved-blade/",
+        "role": "Blader",
+        "height": 220.0,
+        "radius": 45.0,
+        "weight": 1,
+        "position": [
+          0.598,
+          0.497
+        ]
+      },
+      {
+        "name": "Tempered Spear",
+        "npc": 28687,
+        "url": "https://bdoatlas.com/monster/28687/tempered-spear/",
+        "role": "Mercenary",
+        "height": 220.0,
+        "radius": 45.0,
+        "weight": 1,
+        "position": [
+          -0.907,
+          -0.139
+        ]
+      },
+      {
+        "name": "Steadfast Arrow",
+        "npc": 28688,
+        "url": "https://bdoatlas.com/monster/28688/steadfast-arrow/",
+        "role": "Archer",
+        "height": 220.0,
+        "radius": 45.0,
+        "weight": 0.92,
+        "position": [
+          0.738,
+          -1.17
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Scales of Judgment",
+    "id": 119,
+    "level": 74,
+    "sheet": 415,
+    "recommended": 2455,
+    "dp": 500,
+    "cap": 2485,
+    "url": "https://bdodb.wiki/zones/lv-74-scales-of-judgment",
+    "hp": 1560000,
+    "dr": 2085,
+    "spread": 2.5,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Aetos",
+        "npc": 29483,
+        "url": "https://bdoatlas.com/monster/29483/aetos/",
+        "role": "Mercenary",
+        "height": 275.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.346,
+          0.307
+        ]
+      },
+      {
+        "name": "Sinner of Accusation",
+        "npc": 29484,
+        "url": "https://bdoatlas.com/monster/29484/sinner-of-accusation/",
+        "role": "Mercenary",
+        "height": 240.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          -0.674,
+          -0.185
+        ]
+      },
+      {
+        "name": "Sinner of Blind Faith",
+        "npc": 29487,
+        "url": "https://bdoatlas.com/monster/29487/sinner-of-blind-faith/",
+        "role": "Mercenary",
+        "height": 210.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.63,
+          -0.546
+        ]
+      },
+      {
+        "name": "Sinner of Rejection",
+        "npc": 29488,
+        "url": "https://bdoatlas.com/monster/29488/sinner-of-rejection/",
+        "role": "Mercenary",
+        "height": 210.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          -0.179,
+          0.726
+        ]
+      },
+      {
+        "name": "Sinner of Invasion",
+        "npc": 29489,
+        "url": "https://bdoatlas.com/monster/29489/sinner-of-invasion/",
+        "role": "Mercenary",
+        "height": 210.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          -0.458,
+          -0.884
+        ]
+      },
+      {
+        "name": "Sinner of Accusation",
+        "npc": 29484,
+        "url": "https://bdoatlas.com/monster/29484/sinner-of-accusation/",
+        "role": "Mercenary",
+        "height": 240.0,
+        "radius": 60.0,
+        "weight": 1,
+        "position": [
+          0.921,
+          0.186
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Event Horizon",
+    "id": 118,
+    "level": 75,
+    "sheet": 420,
+    "recommended": 2570,
+    "dp": 505,
+    "cap": 2600,
+    "url": "https://bdodb.wiki/zones/lv-75-event-horizon",
+    "hp": 1600000,
+    "dr": 2200,
+    "spread": 2.35,
+    "speed": 2.65,
+    "mobs": [
+      {
+        "name": "Despair-Consumed Knight",
+        "npc": 28717,
+        "url": "https://bdoatlas.com/monster/28717/despair-consumed-knight/",
+        "role": "Knight",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -0.42,
+          -0.9
+        ]
+      },
+      {
+        "name": "Despair-Consumed Valkyrie",
+        "npc": 28718,
+        "url": "https://bdoatlas.com/monster/28718/despair-consumed-valkyrie/",
+        "role": "Valkyrie",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          0.15,
+          -0.64
+        ]
+      },
+      {
+        "name": "Despair-Consumed Archer",
+        "npc": 28721,
+        "url": "https://bdoatlas.com/monster/28721/despair-consumed-archer/",
+        "role": "Archer",
+        "height": 250.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          1.14,
+          -0.42
+        ]
+      },
+      {
+        "name": "Despair-Consumed Blader",
+        "npc": 28719,
+        "url": "https://bdoatlas.com/monster/28719/despair-consumed-blader/",
+        "role": "Blader",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          0.94,
+          -0.56
+        ]
+      },
+      {
+        "name": "Despair-Consumed Sorceress",
+        "npc": 28723,
+        "url": "https://bdoatlas.com/monster/28723/despair-consumed-sorceress/",
+        "role": "Sorceress",
+        "height": 270.0,
+        "radius": 100.0,
+        "weight": 1,
+        "position": [
+          -0.38,
+          -0.06
+        ]
+      },
+      {
+        "name": "Despair-Consumed Mercenary",
+        "npc": 28720,
+        "url": "https://bdoatlas.com/monster/28720/despair-consumed-mercenary/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -0.93,
+          0.22
+        ]
+      },
+      {
+        "name": "Despair-Consumed Mercenary",
+        "npc": 28720,
+        "url": "https://bdoatlas.com/monster/28720/despair-consumed-mercenary/",
+        "role": "Mercenary",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          0.16,
+          0.28
+        ]
+      },
+      {
+        "name": "Despair-Consumed Mermaid",
+        "npc": 28725,
+        "url": "https://bdoatlas.com/monster/28725/despair-consumed-mermaid/",
+        "role": "Mermaid",
+        "height": 270.0,
+        "radius": 70.0,
+        "weight": 1,
+        "position": [
+          -1.12,
+          -0.51
+        ]
+      }
+    ]
+  }
+]

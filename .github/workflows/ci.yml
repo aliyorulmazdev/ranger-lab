@@ -1,0 +1,68 @@
+name: Ranger Lab
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: lab-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rust, model and RRL checks
+        run: |
+          rustup toolchain install 1.94.1 --profile minimal --component clippy,rustfmt
+          rustup default 1.94.1
+          cargo fmt --check
+          cargo clippy --release --locked --all-targets -- -D warnings
+          cargo test --release --locked
+          cargo build --release --locked
+          python3 tools/service_check.py
+      - name: Client
+        working-directory: web
+        run: |
+          npm ci
+          npm run build
+      - name: Browser smoke test
+        env:
+          BROWSER_CHANNEL: chromium
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+          ./target/release/ranger-lab &
+          pid=$!
+          trap 'kill "$pid" || true' EXIT
+          curl -fsS --retry 8 --retry-connrefused http://127.0.0.1:4180/api/health
+          python3 tools/browser_check.py
+      - name: Validate production configuration
+        run: |
+          docker compose config --quiet
+          docker run --rm -e SITE_ADDRESS=:80 -v "$PWD/deploy/Caddyfile:/etc/caddy/Caddyfile:ro" caddy:2-alpine caddy validate --config /etc/caddy/Caddyfile
+      - name: Route benchmark
+        run: |
+          ./target/release/ranger-lab bench --zone 118 --deep > report.json
+          python3 tools/summary.py report.json >> "$GITHUB_STEP_SUMMARY"
+  image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Smoke-test the complete stack
+        run: |
+          docker compose up --build -d
+          trap 'docker compose down -v' EXIT
+          curl -fsS --retry 10 --retry-connrefused http://127.0.0.1/api/health
+          curl -fsS http://127.0.0.1/ | grep -F 'Ranger Lab'

@@ -1,0 +1,21 @@
+# name, zone ID (or *), aim, then skill codes. No saved scores.
+route Cooge * ranged VK WZ BB RW WW TP RG SH GW NT WB WZ ER DI BB RW VK WZ SQ BA WoW C
+route Crosswind * center BB RW WW TP WS RG GW NT ER DI CB BB RW WS SQ BA
+route Breakwater 118 ranged NT BB RW WW TP RG WS GW ER DI CB BB RW VK WZ WB
+route Short * nearest RG BB RW WW TP WB NT GW ER DI SQ BA
+route Passage * center SH BB RW WW TP SQ BA RG GW WB NT ER DI CB BB RW VK WZ
+route Return * ranged RG GW CB WB NT BB VK WZ RW ER DI SQ BA BY C BB RW WW TP
+
+# Optional fixed add-on pairs for a community challenger
+addon Breakwater NT Shred Speed
+addon Breakwater BB Crit CritDamage
+addon Breakwater WW Back Move
+addon Breakwater RG CritDamage Shred
+addon Breakwater CB Shred Crit
+addon Breakwater TP Accuracy Dodge
+
+# AoE first when there are enough bodies to justify it.
+route Canopy * center NT ER DI RG WS BB RW WW TP SQ BA
+when Canopy targets ge 6
+addon Canopy NT Shred Speed
+addon Canopy ER Crit CritDamage

@@ -1,0 +1,28 @@
+# Ranger Route Language v1. Blocks are atomic. Edges are directed.
+block Regen RG
+block Breeze BB RW
+block Tempest WW TP
+block Blade WB
+block Tremble NT
+block Guardian GW
+block Elven ER DI
+block Bow SQ BA
+block Cold CB
+block Vine VK WZ
+block Waltz WZ
+block Haven SH
+block Squall SQ
+
+start Regen Breeze Blade Tremble Guardian Elven Bow Cold Haven Squall
+after Regen Breeze Guardian Elven Tremble
+after Breeze Tempest Guardian Blade Vine Bow Squall
+after Tempest Blade Guardian Bow Squall Regen Elven
+after Blade Tremble Elven Guardian Breeze Waltz
+after Tremble Guardian Elven Blade Breeze
+after Guardian Blade Tremble Elven Breeze Waltz
+after Elven Breeze Cold Bow Squall Regen Guardian
+after Bow Regen
+after Cold Breeze Blade
+after Vine Breeze Blade Tremble Guardian
+after Waltz Breeze Blade Tremble Guardian
+after Haven Breeze Guardian Tremble Blade Elven
